@@ -1,8 +1,10 @@
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
-</p>
+# Hi, I'm Pietro 
+
+I'm a **Computer Science and Systems Analysis and Development student** from Brazil, focused on **backend development**. I build REST APIs, model relational data, write automated tests and automate processes using Django, Django REST Framework and Flask.
+
+[LinkedIn](https://www.linkedin.com/in/pietrohansel)  · **[Buy me a coffee](https://buymeacoffee.com/pietrohansel)**
+<!-- [E-mail](mailto:your@email.com) -->
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" />
-  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=pietrohansel&langs_count=20&layout=compact&theme=github_dark&hide_border=true" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Pietro's GitHub profile summary" />
 </p>
